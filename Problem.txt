@@ -1,0 +1,37 @@
+ DURACIÓN:  4 HORAS
+DESARROLLA SOFTWARE USANDO HERRAMIENTAS DE INTELIGENCIA ARTIFICIAL (IA)/AGENTES DE IA PARA LA SIGUIENTE HISTORIA DE USUARIO
+Historia de usuario
+Plataforma Inteligente de Segmentación de Clientes
+Como responsable de operaciones de sucursal en un banco, quiero una herramienta sencilla de segmentación de clientes que me ayude a clasificarlos en niveles Platinum, Gold y silver según el valor de su cuenta y el comportamiento de las transacciones, para poder priorizar la gestión de relaciones y ofrecer servicios personalizados sin necesidad de análisis avanzados.
+Objetivo
+Desarrollar un módulo básico de software que permita a los equipos bancarios segmentar a los clientes mediante un análisis sencillo basado en el valor y gestionarlos en consecuencia.
+Lógica de segmentación de clientes
+•	Clientes Platinum: Cuentas de alto valor con transacciones frecuentes requieren un servicio personalizado y soporte prioritario.
+•	Clientes Gold: Valor y actividad moderados de la cuenta – gestionados con un compromiso regular.
+•	Clientes Silver: Cuentas de bajo valor con actividad mínima – gestionadas con servicios estándar.
+Características principales
+•	Pantalla de inicio de sesión: "Administrador" para establecer reglas, "Gerente de sucursal" para ver el Panel de Control y exportar datos
+•	Motor de reglas: Configurar reglas para clasificar clientes en niveles Platino/Oro/Plata.
+•	Clasificación automática: El sistema asigna niveles basándose en reglas definidas.
+•	Panel de control: Muestra clientes segmentados, sus perfiles, datos financieros con filtros y totales resumidos. 
+•	Opción de exportación: Descargar datos de segmentación de clientes en formato CSV o PDF para uso offline.
+ 
+Entregables
+Se espera que los entregables sean de calidad de producción, garantizando excelencia tanto en contenido como en apariencia visual.
+1.	Documento de requisitos funcionales
+2.	Documento de Arquitectura y Arquitectura de Aplicaciones
+3.	Diseño de bases de datos / Modelos de datos – No se permite entrada JSON de datos, se utiliza cualquier SGBD, los entregables incluyen modelo lógico, modelo físico y diagrama ER
+4.	Diseño UI/UX/Wireframe 
+5.	Código de software y software de funcionamiento
+6.	Scripts de prueba funcional en un CSV o Excel 
+7.	Matriz de trazabilidad en CSV o Excel
+8.	Manual de usuario final - Pantallas y guía de ayuda
+9.	Agente de IA – "Code Quality Checker" construido con un marco de IA y Streamlit o Gradio; toma el código y la lista de comprobación como entrada y proporciona observaciones sobre cada elemento de la lista y sugerencias para mejoras, si las hubo.
+Instrucciones
+Utiliza herramientas de IA o crea tus propios agentes de IA (BYOAA) para desarrollar el software y los entregables.
+•	Selección de herramientas: Evalúa y selecciona cuidadosamente las herramientas o frameworks de IA más adecuados para cada fase del proyecto. Si estás creando agentes de IA personalizados, asegúrate de que sean escalables y mantenibles. Se dará un peso adicional si el equipo construye su propio agente de IA para crear los entregables.
+•	Estándares de calidad: Cumplir estrictamente con los estándares de programación y las mejores prácticas para el desarrollo de software. Aplica patrones de diseño consistentes, revisiones de código y pruebas automatizadas para mantener la alta calidad.
+•	Integración: Garantizar una integración fluida de los componentes con la arquitectura general de la aplicación.
+•	Pruebas: Preparar casos de prueba completos, incluyendo escenarios funcionales y no funcionales. 
+•	Documentación: Mantener una documentación clara y detallada de todos los entregables, incluyendo diagramas de arquitectura, modelos de datos y manuales de usuario. Actualiza los documentos regularmente a medida que se realizan cambios.
+•	Experiencia de usuario: Prioriza un enfoque centrado en el usuario en el diseño UI/UX. Evita usar Streamlit o Gradio para la interfaz de usuario.
