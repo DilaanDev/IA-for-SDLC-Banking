@@ -1,0 +1,8 @@
+RequisitoID,Descripcion,CasosPrueba
+FR-001,Autenticacion por roles,TC-001;TC-009
+FR-002,Administrar reglas de segmentacion,TC-002
+FR-003,Importacion CSV de datos,TC-003;TC-004
+FR-004,Clasificacion automatica de clientes,TC-005
+FR-005,Panel con filtros y totales,TC-006;TC-007
+FR-006,Exportacion CSV y PDF,TC-008;TC-009
+FR-007,Agente IA Code Quality Checker,TC-010

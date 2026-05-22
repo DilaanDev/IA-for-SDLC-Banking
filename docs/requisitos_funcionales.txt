@@ -1,0 +1,25 @@
+Documento de Requisitos Funcionales
+Proyecto: Plataforma Inteligente de Segmentacion de Clientes
+
+1. Alcance
+El sistema permite segmentar clientes bancarios en niveles Platinum, Gold y Silver con base en reglas configurables, visualizar la informacion en un panel de control y exportar resultados. Incluye un agente de IA para revision de calidad de codigo usando Groq.
+
+2. Roles
+- Administrador: configura reglas, importa datos y ejecuta la segmentacion.
+- Gerente de sucursal: consulta el panel y exporta datos.
+
+3. Requisitos funcionales
+FR-001 Autenticacion por usuario y rol (Administrador, Gerente).
+FR-002 Administrador puede configurar reglas de segmentacion por nivel.
+FR-003 Administrador puede importar clientes y transacciones por CSV.
+FR-004 El sistema asigna automaticamente el segmento segun las reglas vigentes.
+FR-005 Panel de control con filtros por segmento y resumen de totales.
+FR-006 Exportacion de resultados en CSV y PDF.
+FR-007 Agente IA "Code Quality Checker" que recibe codigo y checklist y entrega observaciones.
+
+4. Requisitos no funcionales
+NFR-001 Persistencia en SGBD relacional (PostgreSQL).
+NFR-002 Seguridad: contrasenas con hash bcrypt y tokens JWT.
+NFR-003 Interfaz web responsiva (React) sin Streamlit/Gradio.
+NFR-004 Tiempos de respuesta menores a 2s para consultas de dashboard con menos de 10k clientes.
+NFR-005 Registro claro de errores y mensajes de validacion.

@@ -1,0 +1,46 @@
+Documento de Arquitectura y Arquitectura de Aplicaciones
+
+1. Vista general
+Arquitectura en tres capas con frontend web, backend de servicios y base de datos. El agente de IA se despliega como aplicacion independiente.
+
+2. Componentes
+2.1 Frontend (React)
+- Login por roles.
+- Motor de reglas para Administrador.
+- Panel de control y exportaciones para Gerente.
+
+2.2 Backend (FastAPI)
+- Autenticacion JWT y control de roles.
+- Motor de reglas y segmentacion.
+- Endpoints de dashboard con filtros y totales.
+- Exportacion CSV/PDF.
+- Importacion CSV de clientes y transacciones.
+
+2.3 Base de datos (PostgreSQL)
+- Tablas de usuarios, clientes, cuentas, transacciones, reglas y asignaciones.
+
+2.4 Agente IA (Streamlit)
+- Interfaz para revisar codigo con checklist.
+- Cliente Groq para inferencias.
+
+3. Integraciones
+- Frontend <-> Backend: REST JSON sobre HTTPS.
+- Agente IA <-> Groq API: REST via SDK oficial.
+
+4. Seguridad
+- JWT para sesiones.
+- Hash bcrypt para contrasenas.
+- CORS configurado por entorno.
+- Separacion por roles en endpoints criticos.
+
+5. Flujo de datos (resumen)
+1) Admin importa datos (CSV) y configura reglas.
+2) Admin ejecuta segmentacion y se guardan asignaciones.
+3) Gerente consulta dashboard y exporta resultados.
+4) Equipo de calidad usa el agente IA para revisar codigo.
+
+6. Despliegue recomendado
+- Frontend en servidor web estatico.
+- Backend en contenedor con variables de entorno.
+- Base de datos PostgreSQL dedicada.
+- Agente IA en host separado o contenedor aislado.

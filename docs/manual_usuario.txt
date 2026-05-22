@@ -1,0 +1,40 @@
+Manual de Usuario Final
+
+1. Acceso al sistema
+- Abra la aplicacion web.
+- Ingrese usuario y contrasena.
+- Roles disponibles: Administrador y Gerente.
+
+Credenciales iniciales (cambiar en produccion):
+Administrador: admin / Admin123!
+Gerente: manager / Manager123!
+
+2. Administrador
+2.1 Configurar reglas
+- Ingrese a "Motor de Reglas".
+- Ajuste Balance Promedio y Transacciones 30d por nivel.
+- Presione Guardar por cada regla.
+
+2.2 Importar datos (CSV)
+- Use la seccion "Importacion CSV".
+- Clientes: full_name,email,phone,branch_code,current_balance,avg_balance_3m
+- Transacciones: customer_id,amount,txn_date,txn_type (fecha ISO 8601)
+
+2.3 Ejecutar segmentacion
+- Use el endpoint /segmentation/run en el backend.
+- El sistema actualiza los niveles de cada cliente.
+
+3. Gerente de Sucursal
+3.1 Consultar panel
+- Ingrese al Panel de Control.
+- Filtre por segmento si es necesario.
+- Revise totales y listado de clientes.
+
+3.2 Exportar datos
+- Presione Exportar CSV o Exportar PDF.
+- Guarde el archivo en su equipo.
+
+4. Agente IA Code Quality Checker
+- Abra la aplicacion del agente.
+- Pegue el codigo y la lista de verificacion.
+- Presione Evaluar para obtener observaciones.

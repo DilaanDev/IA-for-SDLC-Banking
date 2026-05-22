@@ -1,0 +1,11 @@
+ID,Nombre,Precondiciones,Pasos,Datos,ResultadoEsperado,Tipo
+TC-001,Login administrador,"Usuario admin existe","1 Ingresar usuario y contrasena 2 Presionar Ingresar","admin / Admin123!","Acceso concedido y redireccion a Motor de Reglas",Seguridad
+TC-002,Actualizar regla Platinum,"Admin autenticado","1 Cambiar valores 2 Guardar","min_avg_balance=1500000,min_txn_count_30d=25","Regla actualizada y visible en lista",Funcional
+TC-003,Importar clientes CSV,"Admin autenticado","1 Seleccionar archivo 2 Subir","CSV clientes valido","Clientes creados y respuesta con cantidad",Funcional
+TC-004,Importar transacciones CSV,"Admin autenticado y clientes creados","1 Seleccionar archivo 2 Subir","CSV transacciones valido","Transacciones creadas y respuesta con cantidad",Funcional
+TC-005,Ejecutar segmentacion,"Reglas configuradas y datos cargados","1 Llamar /segmentation/run","N/A","Asignaciones creadas o actualizadas",Funcional
+TC-006,Panel con filtro Gold,"Gerente autenticado y asignaciones creadas","1 Seleccionar Gold en filtro","N/A","Listado solo con clientes Gold",Funcional
+TC-007,Resumen de dashboard,"Gerente autenticado","1 Abrir panel","N/A","Totales de clientes y balance visibles",Funcional
+TC-008,Exportar CSV,"Gerente autenticado","1 Click Exportar CSV","N/A","Archivo CSV descargado",Funcional
+TC-009,Exportar PDF,"Gerente autenticado","1 Click Exportar PDF","N/A","Archivo PDF descargado",Funcional
+TC-010,Agente IA Code Quality,"API Groq configurada","1 Ingresar codigo 2 Ingresar checklist 3 Evaluar","Codigo y lista","Resultado con estado y sugerencias",Funcional

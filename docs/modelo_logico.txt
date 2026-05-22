@@ -1,0 +1,54 @@
+Modelo Logico de Datos
+
+Entidades:
+1) users
+   - id (PK)
+   - username (UNIQUE)
+   - full_name
+   - hashed_password
+   - role
+   - is_active
+   - created_at
+
+2) customers
+   - id (PK)
+   - full_name
+   - email (UNIQUE)
+   - phone
+   - branch_code
+   - created_at
+
+3) accounts
+   - id (PK)
+   - customer_id (FK -> customers.id)
+   - current_balance
+   - avg_balance_3m
+   - currency
+
+4) transactions
+   - id (PK)
+   - customer_id (FK -> customers.id)
+   - amount
+   - txn_date
+   - txn_type
+
+5) segment_rules
+   - id (PK)
+   - segment (UNIQUE)
+   - min_avg_balance
+   - min_txn_count_30d
+   - created_at
+   - updated_at
+
+6) segment_assignments
+   - id (PK)
+   - customer_id (FK -> customers.id, UNIQUE)
+   - segment
+   - rule_id (FK -> segment_rules.id)
+   - assigned_at
+
+Relaciones:
+- customers 1..N accounts
+- customers 1..N transactions
+- customers 1..1 segment_assignments
+- segment_rules 1..N segment_assignments

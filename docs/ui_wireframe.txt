@@ -1,0 +1,31 @@
+UI/UX Wireframe (ASCII)
+
+Pantalla de Login
+------------------------------------------------------
+|  Logo Banco                                         |
+|  Usuario: [____________________]                    |
+|  Contrasena: [__________________]                   |
+|  [ Ingresar ]                                       |
+------------------------------------------------------
+
+Pantalla Administrador - Motor de Reglas
+------------------------------------------------------
+| Motor de Reglas                                     |
+| Nivel | Balance Promedio | Tx 30d | [Guardar]       |
+| Platinum | [_____] | [___] | [Guardar]              |
+| Gold     | [_____] | [___] | [Guardar]              |
+| Silver   | [_____] | [___] | [Guardar]              |
+------------------------------------------------------
+| Importacion CSV                                     |
+| Clientes: [Seleccionar archivo] [Subir]             |
+| Transacciones: [Seleccionar archivo] [Subir]        |
+------------------------------------------------------
+
+Pantalla Gerente - Panel de Control
+------------------------------------------------------
+| Panel de Control                                    |
+| Filtro Segmento: [Todos v]                          |
+| Totales: Clientes, Balance Total                    |
+| Tabla: Cliente | Email | Segmento | Balance | Tx30d  |
+| [Exportar CSV] [Exportar PDF]                       |
+------------------------------------------------------

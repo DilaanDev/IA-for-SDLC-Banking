@@ -1,0 +1,18 @@
+DIAGRAMA ER (ASCII)
+
+USERS
+  [id] PK
+  [username]
+
+CUSTOMERS 1 --- N ACCOUNTS
+  [id] PK             [id] PK
+                       [customer_id] FK
+
+CUSTOMERS 1 --- N TRANSACTIONS
+  [id] PK             [id] PK
+                       [customer_id] FK
+
+SEGMENT_RULES 1 --- N SEGMENT_ASSIGNMENTS N --- 1 CUSTOMERS
+  [id] PK             [id] PK              [id] PK
+  [segment]           [customer_id] FK     [full_name]
+                      [rule_id] FK
